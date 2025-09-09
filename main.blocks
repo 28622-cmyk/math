@@ -1,0 +1,31 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="E|Nz9vh@qPmR/b-)5ikQ" x="225" y="20"><statement name="HANDLER"><block type="device_show_leds" id="J5@PgjL{Uq3sjL%`TIw9"><field name="LEDS">`
+        . . # . . 
+        . # # . . 
+        . . # . . 
+        . . # . . 
+        . # # # .
+        `</field><next><block type="device_pause" id="THd{OyKCPm$!5?v.pZT9"><value name="pause"><shadow type="timePicker" id="Ba7q)Jl)k/8st2fkm^!j"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="J#LzK5!bcBiSKD-Q%Byw"><field name="LEDS">`
+        . . . . . 
+        . . # . . 
+        . # # # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="t]m%}1S.?]Xp`b)3GALQ"><value name="pause"><shadow type="timePicker" id="Z4mrKd*`*w)(5gU,S!6|"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="[3[*L}jd.W|FTO}a?dO^"><field name="LEDS">`
+        . # # # . 
+        . # . # . 
+        . # # # . 
+        . . . # . 
+        . . . # .
+        `</field><next><block type="device_pause" id="FeG|-S4P.m[*ZwB5[r9T"><value name="pause"><shadow type="timePicker" id=";g2+s^v9Z(0U8wop+XW5"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="D}X]u/+=DoKPz?g%lecG"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . . . . . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_pause" id="ldIok*9nM*G:m}5X)iu]"><value name="pause"><shadow type="timePicker" id="s42SO+ytb7mWs%bOqbgz"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id=".}C%JMx]u_z4rclBBO-v"><field name="LEDS">`
+        # . # # # 
+        # . # . # 
+        # . # . # 
+        # . # . # 
+        # . # # #
+        `</field><next><block type="device_pause" id="L/~](.$}x-Tt`Y@1C=3~"><value name="pause"><shadow type="timePicker" id=";t/fz]T=6LP{~|MWYt.j"><field name="ms">500</field></shadow></value><next><block type="basic_show_icon" id=",AJ1k$LKc01eQ8=Ce9~y"><field name="i">IconNames.Happy</field><next><block type="device_pause" id="[IvOE+T3*=^Be+b5)=M|"><value name="pause"><shadow type="timePicker" id="i$sI7`B`7?jx}IM0bc}{"><field name="ms">500</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
